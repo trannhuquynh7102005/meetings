@@ -1,0 +1,67 @@
+.attendance{
+    padding:20px;
+}
+
+.attendance h2{
+    margin-bottom:20px;
+}
+
+.attendance-list{
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+.attendance-card{
+    background:white;
+    padding:20px;
+    border-radius:12px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    box-shadow:0 8px 20px rgba(0,0,0,0.05);
+}
+
+.info h3{
+    margin-bottom:5px;
+}
+
+.info p{
+    color:#666;
+    font-size:14px;
+}
+
+.status-box{
+    display:flex;
+    align-items:center;
+}
+
+.status{
+    padding:8px 12px;
+    border-radius:20px;
+    font-size:13px;
+    font-weight:600;
+}
+
+.attended{
+    background:#dcfce7;
+    color:#16a34a;
+}
+
+.absent{
+    background:#fee2e2;
+    color:#dc2626;
+}
+
+.checkin-btn{
+    background:#2563eb;
+    color:white;
+    border:none;
+    padding:10px 15px;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+.checkin-btn:hover{
+    background:#1d4ed8;
+}

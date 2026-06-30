@@ -1,0 +1,36 @@
+.dashboard{
+    padding:20px;
+}
+
+.dashboard h2{
+    margin-bottom:20px;
+}
+
+.stats{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:20px;
+}
+
+.card{
+    padding:20px;
+    border-radius:12px;
+    color:white;
+    box-shadow:0 10px 20px rgba(0,0,0,0.1);
+}
+
+.card h3{
+    font-size:28px;
+    margin-bottom:5px;
+}
+
+.blue{ background:#3b82f6; }
+.green{ background:#10b981; }
+.orange{ background:#f59e0b; }
+.purple{ background:#8b5cf6; }
+
+@media(max-width:900px){
+    .stats{
+        grid-template-columns:repeat(2,1fr);
+    }
+}

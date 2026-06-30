@@ -1,0 +1,45 @@
+.manage{
+    padding:20px;
+}
+
+.table .row{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:12px;
+    background:white;
+    margin-bottom:10px;
+    border-radius:8px;
+}
+
+.admin{
+    color:#dc2626;
+    font-weight:bold;
+}
+
+.user{
+    color:#2563eb;
+    font-weight:bold;
+}
+
+.actions{
+    display:flex;
+    gap:10px;
+}
+
+.actions button{
+    padding:6px 10px;
+    border:none;
+    border-radius:6px;
+    cursor:pointer;
+}
+
+.actions button:first-child{
+    background:#f59e0b;
+    color:white;
+}
+
+.actions button:last-child{
+    background:#ef4444;
+    color:white;
+}   
